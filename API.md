@@ -146,3 +146,45 @@ GET ```http://localhost:3000/api/v2/oneclick_refernet/sub_sub_categories?sub_cat
     }
 ]
 ```
+
+
+## Services
+
+### Sample Request
+
+GET ```http://localhost:3000/api/v2/oneclick_refernet/services?sub_sub_category=At Risk/Homeless Housing Related Assistance Programs * Veterans```
+
+### Sample Response
+
+```
+[
+    {
+        "agency_name": "SOCIETY OF SAINT VINCENT DE PAUL SOUTH PINELLAS",
+        "site_name": "SOCIETY OF SAINT VINCENT DE PAUL SOUTH PINELLAS",
+        "lat": 28.2504381307139,
+        "lng": -82.7197859337115,
+        "address": "6321 Grand Boulevard, New Port Richey, FL 34652"
+    },
+    {
+        "agency_name": "SOCIETY OF SAINT VINCENT DE PAUL SOUTH PINELLAS",
+        "site_name": "SOCIETY OF SAINT VINCENT DE PAUL SOUTH PINELLAS - POLK",
+        "lat": 28.0104548,
+        "lng": -81.9250347,
+        "address": "1959 E Edgewood Drive, Suite 102, Lakeland, FL 33803"
+    },
+    {
+        "agency_name": "MERIDIAN BEHAVIORAL HEALTHCARE",
+        "site_name": "MERIDIAN BEHAVIORAL HEALTHCARE - VETERANS SERVICES",
+        "lat": 29.6652538,
+        "lng": -82.3388186,
+        "address": "1405 Northwest 13th Street, Suite E, Gainesville, FL 32608"
+    },
+    {
+        "agency_name": "FAMILY ENDEAVORS",
+        "site_name": "FAMILY ENDEAVORS - GAINESVILLE",
+        "lat": 29.6897944,
+        "lng": -82.4038331,
+        "address": "5800 Northwest 39th Avenue, Suite 102, Gainesville, FL 32606"
+    }
+]
+```

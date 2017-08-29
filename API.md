@@ -154,7 +154,7 @@ GET ```http://localhost:3000/api/v2/oneclick_refernet/sub_sub_categories?sub_cat
 
 GET ```http://localhost:3000/api/v2/oneclick_refernet/services?sub_sub_category=At Risk/Homeless Housing Related Assistance Programs * Veterans&lat=28.539750&lng=-81.371424```
 
-Note: The lat,lng are optional parameters.  Including them will return driving times and transit times to each service.
+_Note_: The lat,lng are optional parameters.  Including them will return driving times and transit times to each service.
 
 ### Sample Response
 
@@ -200,4 +200,5 @@ Note: The lat,lng are optional parameters.  Including them will return driving t
       "drive_time":7028,
       "transit_time":12282
    }
-]```
+]
+```

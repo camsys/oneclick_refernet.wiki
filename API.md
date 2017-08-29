@@ -152,39 +152,52 @@ GET ```http://localhost:3000/api/v2/oneclick_refernet/sub_sub_categories?sub_cat
 
 ### Sample Request
 
-GET ```http://localhost:3000/api/v2/oneclick_refernet/services?sub_sub_category=At Risk/Homeless Housing Related Assistance Programs * Veterans```
+GET ```http://localhost:3000/api/v2/oneclick_refernet/services?sub_sub_category=At Risk/Homeless Housing Related Assistance Programs * Veterans&lat=28.539750&lng=-81.371424```
+
+Note: The lat,lng are optional parameters.  Including them will return driving times and transit times to each service.
 
 ### Sample Response
 
 ```
 [
-    {
-        "agency_name": "SOCIETY OF SAINT VINCENT DE PAUL SOUTH PINELLAS",
-        "site_name": "SOCIETY OF SAINT VINCENT DE PAUL SOUTH PINELLAS",
-        "lat": 28.2504381307139,
-        "lng": -82.7197859337115,
-        "address": "6321 Grand Boulevard, New Port Richey, FL 34652"
-    },
-    {
-        "agency_name": "SOCIETY OF SAINT VINCENT DE PAUL SOUTH PINELLAS",
-        "site_name": "SOCIETY OF SAINT VINCENT DE PAUL SOUTH PINELLAS - POLK",
-        "lat": 28.0104548,
-        "lng": -81.9250347,
-        "address": "1959 E Edgewood Drive, Suite 102, Lakeland, FL 33803"
-    },
-    {
-        "agency_name": "MERIDIAN BEHAVIORAL HEALTHCARE",
-        "site_name": "MERIDIAN BEHAVIORAL HEALTHCARE - VETERANS SERVICES",
-        "lat": 29.6652538,
-        "lng": -82.3388186,
-        "address": "1405 Northwest 13th Street, Suite E, Gainesville, FL 32608"
-    },
-    {
-        "agency_name": "FAMILY ENDEAVORS",
-        "site_name": "FAMILY ENDEAVORS - GAINESVILLE",
-        "lat": 29.6897944,
-        "lng": -82.4038331,
-        "address": "5800 Northwest 39th Avenue, Suite 102, Gainesville, FL 32606"
-    }
-]
-```
+   {
+      "service_id":null,
+      "agency_name":"SOCIETY OF SAINT VINCENT DE PAUL SOUTH PINELLAS",
+      "site_name":"SOCIETY OF SAINT VINCENT DE PAUL SOUTH PINELLAS",
+      "lat":28.2504381307139,
+      "lng":-82.7197859337115,
+      "address":"6321 Grand Boulevard, New Port Richey, FL 34652",
+      "drive_time":8411,
+      "transit_time":null
+   },
+   {
+      "service_id":null,
+      "agency_name":"SOCIETY OF SAINT VINCENT DE PAUL SOUTH PINELLAS",
+      "site_name":"SOCIETY OF SAINT VINCENT DE PAUL SOUTH PINELLAS - POLK",
+      "lat":28.0104548,
+      "lng":-81.9250347,
+      "address":"1959 E Edgewood Drive, Suite 102, Lakeland, FL 33803",
+      "drive_time":3996,
+      "transit_time":8792
+   },
+   {
+      "service_id":null,
+      "agency_name":"MERIDIAN BEHAVIORAL HEALTHCARE",
+      "site_name":"MERIDIAN BEHAVIORAL HEALTHCARE - VETERANS SERVICES",
+      "lat":29.6652538,
+      "lng":-82.3388186,
+      "address":"1405 Northwest 13th Street, Suite E, Gainesville, FL 32608",
+      "drive_time":7369,
+      "transit_time":null
+   },
+   {
+      "service_id":null,
+      "agency_name":"FAMILY ENDEAVORS",
+      "site_name":"FAMILY ENDEAVORS - GAINESVILLE",
+      "lat":29.6897944,
+      "lng":-82.4038331,
+      "address":"5800 Northwest 39th Avenue, Suite 102, Gainesville, FL 32606",
+      "drive_time":7028,
+      "transit_time":12282
+   }
+]```

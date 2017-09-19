@@ -1,0 +1,20 @@
+# OneclickReferNET Engine Rake Tasks
+
+## Load Database
+
+To load all tables from the ReferNET database, run:
+
+```
+rake oneclick_refernet:load_database
+```
+
+This will take a while, and if any errors are encountered, the changes will be rolled back.
+
+
+## Load Database on Sunday
+
+This task checks if it's Sunday, and if so it runs `load_database`. This is useful because Heroku does not allow scheduling tasks at less frequent intervals than daily.
+
+```
+rake oneclick_refernet:load_database_on_sunday
+```

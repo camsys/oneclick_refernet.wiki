@@ -202,3 +202,76 @@ _Note_: The lat,lng are optional parameters.  Including them will return driving
    }
 ]
 ```
+
+## Keyword Search
+
+### Request
+
+GET ```http://localhost:3000/api/v2/oneclick_refernet/search?term=```
+
+_term_ param is a string to search across categories and service text fields.
+
+#### Sample Request
+
+GET ```http://localhost:3000/api/v2/oneclick_refernet/search?term=health```
+
+### Response
+
+Responses come in a _results_ array of response hashes. Each response hash contains an _id_, _type_ which is the name of the model class of the result, _label_ for displaying the result, and a _score_ identifying how good of a match the result is. Maximum of 30 results will be returned.
+
+#### Sample Response
+
+```
+{
+    "results": [
+        {
+            "id": 19,
+            "type": "OneclickRefernet::Category",
+            "label": "Health and Medical Care",
+            "score": 3.0967867
+        },
+        {
+            "id": 101,
+            "type": "OneclickRefernet::SubCategory",
+            "label": "Mental Health Care Services",
+            "score": 3.0967867
+        },
+        {
+            "id": 518,
+            "type": "OneclickRefernet::SubSubCategory",
+            "label": "Community Mental Health Agencies",
+            "score": 3.0967867
+        },
+        {
+            "id": 519,
+            "type": "OneclickRefernet::SubSubCategory",
+            "label": "General Mental Health Information/Education",
+            "score": 3.0967867
+        },
+        {
+            "id": 535,
+            "type": "OneclickRefernet::SubSubCategory",
+            "label": "Health/Disability Related Support Groups",
+            "score": 3.0967867
+        },
+        {
+            "id": 578,
+            "type": "OneclickRefernet::SubSubCategory",
+            "label": "Home Health Aide Services",
+            "score": 3.0967867
+        },
+        {
+            "id": 20,
+            "type": "OneclickRefernet::Category",
+            "label": "Health Insurance, Medicaid and Medicare",
+            "score": 2.7096884
+        },
+        {
+            "id": 4641,
+            "type": "OneclickRefernet::Service",
+            "label": "TRUE HEALTH - CHENEY WELLNESS COTTAGE",
+            "score": 1.23914
+        }
+    ]
+}
+```

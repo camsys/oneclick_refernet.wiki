@@ -243,30 +243,6 @@ Responses come in a _results_ array of response hashes. Each response hash conta
             "score": 3.0967867
         },
         {
-            "id": 519,
-            "type": "OneclickRefernet::SubSubCategory",
-            "label": "General Mental Health Information/Education",
-            "score": 3.0967867
-        },
-        {
-            "id": 535,
-            "type": "OneclickRefernet::SubSubCategory",
-            "label": "Health/Disability Related Support Groups",
-            "score": 3.0967867
-        },
-        {
-            "id": 578,
-            "type": "OneclickRefernet::SubSubCategory",
-            "label": "Home Health Aide Services",
-            "score": 3.0967867
-        },
-        {
-            "id": 20,
-            "type": "OneclickRefernet::Category",
-            "label": "Health Insurance, Medicaid and Medicare",
-            "score": 2.7096884
-        },
-        {
             "id": 4641,
             "type": "OneclickRefernet::Service",
             "label": "TRUE HEALTH - CHENEY WELLNESS COTTAGE",

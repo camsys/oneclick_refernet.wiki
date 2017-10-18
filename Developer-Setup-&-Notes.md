@@ -7,3 +7,7 @@
 1. Run ```rake oneclick_refernet:load_database``` to pull the database from ReferNET. This will take a while.
 
 See [[https://github.com/camsys/oneclick-core/wiki/Developer-Setup-&-Notes#oneclick-refernet]] for ReferNET setup in the context of OneClick.
+
+# Keyword Search
+
+OneclickReferNET uses the [[sunspot_rails|https://github.com/sunspot/sunspot]] gem for searching, which leverages the [[Solr|http://www.solrtutorial.com/solr-search-relevancy.html]] search engine.

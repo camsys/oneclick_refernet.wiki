@@ -11,3 +11,5 @@ See [[https://github.com/camsys/oneclick-core/wiki/Developer-Setup-&-Notes#onecl
 # Keyword Search
 
 OneclickReferNET uses the [[sunspot_rails|https://github.com/sunspot/sunspot]] gem for searching, which leverages the [[Solr|http://www.solrtutorial.com/solr-search-relevancy.html]] search engine.
+
+After making changes to how searching is done, you may need to re-index the tables. Do this by running ```rake sunspot:reindex``` and ```rake sunspot:solr:restart```. This should be done automatically by the engine when mounted on another application.

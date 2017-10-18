@@ -217,7 +217,7 @@ GET ```http://localhost:3000/api/v2/oneclick_refernet/search?term=health```
 
 ### Response
 
-Responses come in a _results_ array of response hashes. Each response hash contains an _id_, _type_ which is the name of the model class of the result, _label_ for displaying the result, and a _score_ identifying how good of a match the result is. Maximum of 30 results will be returned.
+Responses come in a _results_ array of response hashes. Each response hash contains the result record's _id_, _type_ which is the name of the model class of the result record, _label_ for displaying the result, and a _score_ identifying how good of a match the result is. Maximum of 30 results will be returned.
 
 #### Sample Response
 

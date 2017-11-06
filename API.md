@@ -234,25 +234,46 @@ Maximum of 20 results will be returned.
             "id": 19,
             "type": "OneclickRefernet::Category",
             "label": "Health and Medical Care",
-            "score": 3.0967867
+            "result": {
+                "name": "Health and Medical Care",
+                "service_count": 809
+            }
         },
         {
             "id": 101,
             "type": "OneclickRefernet::SubCategory",
             "label": "Mental Health Care Services",
-            "score": 3.0967867
+            "result": {
+                "name": "Mental Health Care Services",
+                "service_count": 95
+            }
         },
         {
-            "id": 518,
+            "id": 499,
             "type": "OneclickRefernet::SubSubCategory",
-            "label": "Community Mental Health Agencies",
-            "score": 3.0967867
+            "label": "Health Insurance Premium Assistance",
+            "result": {
+                "name": "Health Insurance Premium Assistance",
+                "service_count": 1
+            }
         },
         {
-            "id": 4641,
+            "id": 3014,
             "type": "OneclickRefernet::Service",
-            "label": "TRUE HEALTH - CHENEY WELLNESS COTTAGE",
-            "score": 1.23914
+            "label": "ASPIRE HEALTH PARTNERS - THE HACIENDA",
+            "result": {
+                "id": 3014,
+                "refernet_id": 43249,
+                "agency_name": "ASPIRE HEALTH PARTNERS",
+                "site_name": "ASPIRE HEALTH PARTNERS - THE HACIENDA",
+                "lat": 28.699077,
+                "lng": -81.3332612,
+                "address": "225 Wayman Street, Longwood, FL 32750",
+                "url": "http://www.aspirehealthpartners.com",
+                "display_url": "www.aspirehealthpartners.com",
+                "phone": null,
+                "description": "12 unit HUD apartment complex for those dealing with persistent mental health issues. Monitored by case managers and the housing coordinator.\r\n\r\n"
+            }
         }
     ]
 }

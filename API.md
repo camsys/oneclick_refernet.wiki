@@ -11,52 +11,19 @@ GET ```http://localhost:3000/api/v2/oneclick_refernet/categories```
 ```
 [
     {
+        "code": "housing",
         "name": "Housing",
-        "service_count": 760
+        "service_count": 781
     },
     {
+        "code": "financial_aid_clothing_and_material_goods",
         "name": "Financial Aid, Clothing and Material Goods",
-        "service_count": 927
+        "service_count": 1004
     },
     {
+        "code": "food_and_transportation",
         "name": "Food and Transportation",
-        "service_count": 479
-    },
-    {
-        "name": "Disaster and Emergency Services",
-        "service_count": 417
-    },
-    {
-        "name": "Legal, Tax and Immigration Services",
-        "service_count": 192
-    },
-    {
-        "name": "Education and Employment",
-        "service_count": 499
-    },
-    {
-        "name": "Health and Medical Care",
-        "service_count": 811
-    },
-    {
-        "name": "Health Insurance, Medicaid and Medicare",
-        "service_count": 59
-    },
-    {
-        "name": "Mental Health and Substance Abuse",
-        "service_count": 535
-    },
-    {
-        "name": "Consumer and Public Safety",
-        "service_count": 247
-    },
-    {
-        "name": "Community, Children and Elder Services",
-        "service_count": 1127
-    },
-    {
-        "name": "Military Personnel",
-        "service_count": 613
+        "service_count": 505
     }
 ]
 ```
@@ -66,7 +33,7 @@ GET ```http://localhost:3000/api/v2/oneclick_refernet/categories```
 
 ### Sample Request
 
-GET ```http://localhost:3000/api/v2/oneclick_refernet/sub_categories?category=Military Personnel```
+GET ```http://localhost:3000/api/v2/oneclick_refernet/sub_categories?category=education_and_employment```
 
 
 ### Sample Response
@@ -74,24 +41,19 @@ GET ```http://localhost:3000/api/v2/oneclick_refernet/sub_categories?category=Mi
 ```
 [
     {
-        "name": "Financial Assistance",
-        "service_count": 48
+        "code": "child_care_and_early_education_services",
+        "name": "Child Care and Early Education Services",
+        "service_count": 158
     },
     {
-        "name": "Benefits Assistance",
-        "service_count": 94
+        "code": "educational_institutions_schools_and_programs",
+        "name": "Educational Institutions, Schools and Programs",
+        "service_count": 72
     },
     {
-        "name": "Reintegration Support and Mental Health Care",
-        "service_count": 28
-    },
-    {
-        "name": "Housing",
-        "service_count": 248
-    },
-    {
-        "name": "Medical Services",
-        "service_count": 195
+        "code": "adult_education",
+        "name": "Adult Education",
+        "service_count": 75
     }
 ]
 ```
@@ -101,7 +63,7 @@ GET ```http://localhost:3000/api/v2/oneclick_refernet/sub_categories?category=Mi
 
 ### Sample Request
 
-GET ```http://localhost:3000/api/v2/oneclick_refernet/sub_sub_categories?sub_category=Financial Assistance```
+GET ```http://localhost:3000/api/v2/oneclick_refernet/sub_sub_categories?sub_category=child_care_and_early_education_services```
 
 
 ### Sample Response
@@ -109,40 +71,19 @@ GET ```http://localhost:3000/api/v2/oneclick_refernet/sub_sub_categories?sub_cat
 ```
 [
     {
-        "name": "Water Service Payment Assistance * Veterans",
-        "service_count": 5
+        "code": "preschools",
+        "name": "Preschools",
+        "service_count": 36
     },
     {
-        "name": "Undesignated Temporary Financial Assistance * Veterans",
-        "service_count": 5
-    },
-    {
-        "name": "Undesignated Temporary Financial Assistance * Active Military",
-        "service_count": 4
-    },
-    {
-        "name": "Rental Deposit Assistance * Veterans",
+        "code": "head_start",
+        "name": "Head Start",
         "service_count": 6
     },
     {
-        "name": "Rent Payment Assistance * Veterans",
-        "service_count": 10
-    },
-    {
-        "name": "Personal Financial Counseling * Veterans",
-        "service_count": 2
-    },
-    {
-        "name": "Mortgage Payment Assistance * Veterans",
-        "service_count": 2
-    },
-    {
-        "name": "Electric Service Payment Assistance * Veterans",
-        "service_count": 10
-    },
-    {
-        "name": "At Risk/Homeless Housing Related Assistance Programs * Veterans",
-        "service_count": 4
+        "code": "early_intervention_for_children_with_disabilities_delays",
+        "name": "Early Intervention for Children With Disabilities/Delays",
+        "service_count": 19
     }
 ]
 ```
@@ -152,7 +93,7 @@ GET ```http://localhost:3000/api/v2/oneclick_refernet/sub_sub_categories?sub_cat
 
 ### Sample Request
 
-GET ```http://localhost:3000/api/v2/oneclick_refernet/services?sub_sub_category=At Risk/Homeless Housing Related Assistance Programs * Veterans&lat=28.539750&lng=-81.371424```
+GET ```http://localhost:3000/api/v2/oneclick_refernet/services?sub_sub_category=preschools&lat=28.539750&lng=-81.371424```
 
 _Note_: The lat,lng are optional parameters.  Including them will return driving times and transit times to each service.
 
@@ -161,45 +102,35 @@ _Note_: The lat,lng are optional parameters.  Including them will return driving
 ```
 [
    {
-      "service_id":null,
-      "agency_name":"SOCIETY OF SAINT VINCENT DE PAUL SOUTH PINELLAS",
-      "site_name":"SOCIETY OF SAINT VINCENT DE PAUL SOUTH PINELLAS",
-      "lat":28.2504381307139,
-      "lng":-82.7197859337115,
-      "address":"6321 Grand Boulevard, New Port Richey, FL 34652",
-      "drive_time":8411,
-      "transit_time":null
-   },
-   {
-      "service_id":null,
-      "agency_name":"SOCIETY OF SAINT VINCENT DE PAUL SOUTH PINELLAS",
-      "site_name":"SOCIETY OF SAINT VINCENT DE PAUL SOUTH PINELLAS - POLK",
-      "lat":28.0104548,
-      "lng":-81.9250347,
-      "address":"1959 E Edgewood Drive, Suite 102, Lakeland, FL 33803",
-      "drive_time":3996,
-      "transit_time":8792
-   },
-   {
-      "service_id":null,
-      "agency_name":"MERIDIAN BEHAVIORAL HEALTHCARE",
-      "site_name":"MERIDIAN BEHAVIORAL HEALTHCARE - VETERANS SERVICES",
-      "lat":29.6652538,
-      "lng":-82.3388186,
-      "address":"1405 Northwest 13th Street, Suite E, Gainesville, FL 32608",
-      "drive_time":7369,
-      "transit_time":null
-   },
-   {
-      "service_id":null,
-      "agency_name":"FAMILY ENDEAVORS",
-      "site_name":"FAMILY ENDEAVORS - GAINESVILLE",
-      "lat":29.6897944,
-      "lng":-82.4038331,
-      "address":"5800 Northwest 39th Avenue, Suite 102, Gainesville, FL 32606",
-      "drive_time":7028,
-      "transit_time":12282
-   }
+        "id": 12058,
+        "refernet_id": 33190,
+        "agency_name": "EARLY LEARNING COALITION OF THE NATURE COAST",
+        "site_name": "EARLY LEARNING COALITION OF THE NATURE COAST - CHIEFLAND",
+        "lat": 29.4800139988229,
+        "lng": -82.858621135249,
+        "address": "117 NE 1st Street, Chiefland, FL 32626",
+        "url": "http://www.elc-naturecoast.org",
+        "display_url": "http://www.elc-naturecoast.org",
+        "phone": null,
+        "description": "Prepares four-year-olds for kindergarten and continued educational success.",
+        "drive_time": null,
+        "transit_time": null
+    },
+    {
+        "id": 12059,
+        "refernet_id": 33190,
+        "agency_name": "EARLY LEARNING COALITION OF THE NATURE COAST",
+        "site_name": "EARLY LEARNING COALITION OF THE NATURE COAST - CRYSTAL RIVER",
+        "lat": 28.8677071,
+        "lng": -82.581399,
+        "address": "382 N Suncoast Boulevard, Crystal River, FL 34429",
+        "url": "http://www.elc-naturecoast.org",
+        "display_url": "www.elc-naturecoast.org",
+        "phone": null,
+        "description": "Prepares four-year-olds for kindergarten and continued educational success.",
+        "drive_time": null,
+        "transit_time": null
+    }
 ]
 ```
 

@@ -46,7 +46,3 @@ rake oneclick_refernet:load_database_on_sunday
 ## Translate
 
 ```rake oneclick_refernet:translate:all``` creates translations for all refernet tables. Run automatically after database is loaded.
-
-## Prepare Keyword Search
-
-```rake oneclick_refernet:prepare_keyword_search``` invokes the sunspot reindex task, preparing the database to be searchable by keyword.

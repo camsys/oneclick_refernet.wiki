@@ -22,10 +22,10 @@ rake oneclick_refernet:load:services
 
 Once all 4 tables are loaded successfully, confirms the changes (and removes the old tables):
 ```
-rake oneclick_refernet:load_confirm
+rake oneclick_refernet:load:confirm
 ```
 
-Alternatively, you can run ```rake oneclick_refernet:reject``` to undo the loading of all tables, if they haven't been confirmed yet.
+Alternatively, you can run ```rake oneclick_refernet:load:reject``` to undo the loading of all tables, if they haven't been confirmed yet.
 
 After all tables have been loaded and confirmed, the following tasks are run to fill out the details:
 ```

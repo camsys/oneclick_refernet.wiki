@@ -18,7 +18,7 @@ rake oneclick_refernet:load:categories
 rake oneclick_refernet:load:sub_categories
 rake oneclick_refernet:load:sub_sub_categories
 rake oneclick_refernet:load:services
-rake oneclcik_refernet:load:all (short-hand for the above 4 tasks)
+rake oneclick_refernet:load:all (short-hand for the above 4 tasks)
 ```
 
 Once all 4 tables are loaded successfully, confirms the changes (and removes the old tables):

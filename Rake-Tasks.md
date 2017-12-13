@@ -13,19 +13,25 @@ This will take a while, and if any errors are encountered, the changes will be r
 The following tasks are run when you run ```load:database```:
 
 These four tasks load the 4 database tables from ReferNET, catching any errors and rolling back changes as needed. At the end, the new changes will NOT yet be confirmed.
-```rake oneclick_refernet:load:categories```
-```rake oneclick_refernet:load:sub_categories```
-```rake oneclick_refernet:load:sub_sub_categories```
-```rake oneclick_refernet:load:services```
+```
+rake oneclick_refernet:load:categories
+rake oneclick_refernet:load:sub_categories
+rake oneclick_refernet:load:sub_sub_categories
+rake oneclick_refernet:load:services
+```
 
 Once all 4 tables are loaded successfully, confirms the changes (and removes the old tables):
-```rake oneclick_refernet:load_confirm```
+```
+rake oneclick_refernet:load_confirm
+```
 
 Alternatively, you can run ```rake oneclick_refernet:reject``` to undo the loading of all tables, if they haven't been confirmed yet.
 
 After all tables have been loaded and confirmed, the following tasks are run to fill out the details:
-```rake oneclick_refernet:load:service_descriptions```
-```rake oneclick_refernet:translate:all``` (```translate:categories``` and ```translate:services```)
+```
+rake oneclick_refernet:load:service_descriptions
+rake oneclick_refernet:translate:all (translate:categories and translate:services)
+```
 
 
 ## Load Database on Sunday

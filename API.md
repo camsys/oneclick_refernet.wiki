@@ -89,6 +89,27 @@ GET ```http://localhost:3000/api/v2/oneclick_refernet/sub_sub_categories?sub_cat
 ```
 
 
+## Show Category/SubCategory/SubSubCategory
+
+Get details for a single category, subcategory, or subsubcategory by passing its code at the end of the URL.
+
+### Sample Request
+
+GET ```http://localhost:3000/api/v2/oneclick_refernet/categories/housing```
+GET ```http://localhost:3000/api/v2/oneclick_refernet/sub_categories/child_care_and_early_education_services```
+GET ```http://localhost:3000/api/v2/oneclick_refernet/sub_sub_categories/veterans_affairs_medical_centers ```
+
+### Sample Response
+
+```
+{
+    "code": "veterans_affairs_medical_centers",
+    "name": "Veterans Affairs Medical Centers",
+    "service_count": 5
+}
+```
+
+
 ## Services
 
 ### Sample Request

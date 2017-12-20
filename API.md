@@ -155,6 +155,15 @@ _Note_: The lat,lng are optional parameters.  Including them will return driving
 ]
 ```
 
+## Service Details
+Returns details of a particular service based on its ReferNET location_id and service_id
+
+### Sample Request
+GET ```http://localhost:3000/api/v2/services/details?location_id=31857&service_id=14087&locale=es```
+
+### Sample Response
+Returns service JSON in same format as services call.
+
 ## Keyword Search
 
 ### Request
